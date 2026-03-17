@@ -1,0 +1,1919 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Newport Awning Company — Custom Awnings Since 1977 | Orange County, CA</title>
+<meta name="description" content="Newport Awning Company — Orange County's first licensed awning contractor. Family-owned since 1977. Custom retractable awnings, shade sails, and commercial awnings. Free estimates: (714) 556-1204.">
+<meta name="keywords" content="awnings, retractable awnings, shade sails, custom awnings, Orange County, Newport Beach, commercial awnings, residential awnings, patio covers, sunscreens">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://newportawning.com/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Newport Awning Company — Custom Awnings Since 1977">
+<meta property="og:description" content="Family-owned. Hand-built. Orange County's first licensed awning contractor. Custom shade solutions for residential and commercial properties.">
+<meta property="og:image" content="https://newportawning.com/images/8802284_orig.jpg">
+<meta property="og:url" content="https://newportawning.com/">
+<meta property="og:site_name" content="Newport Awning Company">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Newport Awning Company — Custom Awnings Since 1977">
+<meta name="twitter:description" content="Family-owned. Hand-built. Trusted by Southern California for over 47 years.">
+<meta name="twitter:image" content="https://newportawning.com/images/8802284_orig.jpg">
+
+<!-- Schema.org LocalBusiness -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Newport Awning Company",
+  "description": "Orange County's first licensed awning contractor. Family-owned since 1977. Custom retractable awnings, fixed awnings, shade sails, and commercial awning solutions.",
+  "url": "https://newportawning.com",
+  "telephone": "+1-714-556-1204",
+  "foundingDate": "1977",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Orange County",
+    "addressRegion": "CA",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 33.6846,
+    "longitude": -117.8265
+  },
+  "areaServed": "Southern California",
+  "priceRange": "$$",
+  "image": "https://newportawning.com/images/8802284_orig.jpg",
+  "sameAs": [
+    "https://www.facebook.com/NewportAwning",
+    "https://www.instagram.com/newportawning"
+  ],
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+    "opens": "08:00",
+    "closes": "17:00"
+  }
+}
+</script>
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* ============================================
+   RESET & BASE
+   ============================================ */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --navy: #1B3A5C;
+  --warm-white: #FAF7F2;
+  --sandstone: #C4A97D;
+  --terracotta: #C2704F;
+  --slate: #4A5568;
+  --sky: #87AECC;
+  --charcoal: #2D3748;
+  --linen: #EDE8DF;
+  --font-display: 'DM Serif Display', Georgia, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--charcoal);
+  background: var(--warm-white);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ============================================
+   ANIMATIONS
+   ============================================ */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.fade-in-left {
+  opacity: 0;
+  transform: translateX(-40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-in-left.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.fade-in-right {
+  opacity: 0;
+  transform: translateX(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-in-right.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* ============================================
+   NAVIGATION
+   ============================================ */
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background: rgba(250, 247, 242, 0.95);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(196, 169, 125, 0.15);
+  transition: all 0.3s ease;
+}
+
+.nav.scrolled {
+  box-shadow: 0 2px 20px rgba(27, 58, 92, 0.08);
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 72px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.nav-logo {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: var(--navy);
+  letter-spacing: -0.01em;
+}
+
+.nav-logo span {
+  color: var(--sandstone);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  list-style: none;
+}
+
+.nav-links a {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--slate);
+  letter-spacing: 0.02em;
+  transition: color 0.2s;
+  position: relative;
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--sandstone);
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: var(--navy);
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.nav-phone {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: var(--navy) !important;
+  font-size: 0.9rem;
+}
+
+.nav-phone svg {
+  width: 16px;
+  height: 16px;
+  fill: var(--terracotta);
+}
+
+.nav-phone::after {
+  display: none !important;
+}
+
+/* Hamburger */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  padding: 8px;
+  background: none;
+  border: none;
+  z-index: 1001;
+}
+
+.hamburger span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: var(--navy);
+  transition: all 0.3s ease;
+  border-radius: 2px;
+}
+
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/* Mobile nav */
+.mobile-menu {
+  display: none;
+  position: fixed;
+  top: 72px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: var(--warm-white);
+  flex-direction: column;
+  padding: 40px 24px;
+  z-index: 999;
+  opacity: 0;
+  transform: translateY(-10px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.mobile-menu.open {
+  display: flex;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.mobile-menu a {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  color: var(--navy);
+  padding: 16px 0;
+  border-bottom: 1px solid var(--linen);
+  display: block;
+}
+
+.mobile-menu .mobile-phone {
+  margin-top: auto;
+  padding: 24px 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--terracotta);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+@media (max-width: 768px) {
+  .nav-links { display: none; }
+  .hamburger { display: flex; }
+}
+
+/* ============================================
+   HERO
+   ============================================ */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: var(--navy);
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background-image: url('images/8802284_orig.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(27, 58, 92, 0.55) 0%,
+    rgba(27, 58, 92, 0.4) 40%,
+    rgba(45, 55, 72, 0.65) 100%
+  );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 120px 24px 80px;
+  max-width: 800px;
+}
+
+.hero-badge {
+  display: inline-block;
+  padding: 8px 20px;
+  border: 1px solid rgba(196, 169, 125, 0.5);
+  border-radius: 100px;
+  color: var(--sandstone);
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+  backdrop-filter: blur(4px);
+}
+
+.hero h1 {
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  color: #fff;
+  margin-bottom: 20px;
+  letter-spacing: -0.02em;
+}
+
+.hero h1 em {
+  font-style: italic;
+  color: var(--sandstone);
+}
+
+.hero p {
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  color: rgba(255, 255, 255, 0.85);
+  max-width: 560px;
+  margin: 0 auto 40px;
+  font-weight: 300;
+  line-height: 1.7;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+  align-items: center;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 36px;
+  background: var(--terracotta);
+  color: #fff;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  letter-spacing: 0.02em;
+}
+
+.btn-primary:hover {
+  background: #a85c3e;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(194, 112, 79, 0.35);
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 36px;
+  background: transparent;
+  color: #fff;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 500;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+  border-color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.btn-secondary svg {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+}
+
+/* ============================================
+   TRUST BAR
+   ============================================ */
+.trust-bar {
+  background: var(--navy);
+  color: rgba(255, 255, 255, 0.9);
+  padding: 20px 0;
+  overflow: hidden;
+}
+
+.trust-bar-inner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 32px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.trust-bar-inner span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.trust-dot {
+  width: 4px;
+  height: 4px;
+  background: var(--sandstone);
+  border-radius: 50%;
+  display: inline-block;
+}
+
+@media (max-width: 640px) {
+  .trust-bar-inner {
+    gap: 8px 20px;
+    font-size: 0.75rem;
+  }
+}
+
+/* ============================================
+   SECTION COMMON
+   ============================================ */
+.section {
+  padding: 100px 0;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 64px;
+}
+
+.section-label {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--terracotta);
+  margin-bottom: 12px;
+}
+
+.section-title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  color: var(--navy);
+  margin-bottom: 16px;
+}
+
+.section-subtitle {
+  font-size: 1.1rem;
+  color: var(--slate);
+  max-width: 560px;
+  margin: 0 auto;
+  font-weight: 300;
+}
+
+/* ============================================
+   SERVICES
+   ============================================ */
+.services {
+  background: var(--warm-white);
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.service-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 40px 32px;
+  text-align: center;
+  transition: all 0.4s ease;
+  border: 1px solid rgba(196, 169, 125, 0.1);
+  position: relative;
+  overflow: hidden;
+}
+
+.service-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--sandstone);
+  transform: scaleX(0);
+  transition: transform 0.4s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 48px rgba(27, 58, 92, 0.08);
+  border-color: rgba(196, 169, 125, 0.25);
+}
+
+.service-card:hover::before {
+  transform: scaleX(1);
+}
+
+.service-icon {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--linen);
+  border-radius: 12px;
+  transition: background 0.3s ease;
+}
+
+.service-card:hover .service-icon {
+  background: rgba(196, 169, 125, 0.2);
+}
+
+.service-icon svg {
+  width: 28px;
+  height: 28px;
+  stroke: var(--navy);
+  fill: none;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.service-card h3 {
+  font-size: 1.25rem;
+  color: var(--navy);
+  margin-bottom: 12px;
+}
+
+.service-card p {
+  font-size: 0.9rem;
+  color: var(--slate);
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.service-link {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--terracotta);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: gap 0.3s ease;
+}
+
+.service-link:hover {
+  gap: 10px;
+}
+
+.service-link svg {
+  width: 14px;
+  height: 14px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 2;
+}
+
+@media (max-width: 900px) {
+  .services-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 560px) {
+  .services-grid { grid-template-columns: 1fr; }
+}
+
+/* ============================================
+   PORTFOLIO
+   ============================================ */
+.portfolio {
+  background: #fff;
+}
+
+.filter-chips {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 48px;
+  flex-wrap: wrap;
+}
+
+.filter-chip {
+  padding: 8px 24px;
+  border-radius: 100px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--slate);
+  background: var(--linen);
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: var(--font-body);
+}
+
+.filter-chip:hover {
+  border-color: var(--sandstone);
+  color: var(--navy);
+}
+
+.filter-chip.active {
+  background: var(--navy);
+  color: #fff;
+  border-color: var(--navy);
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.gallery-item {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  aspect-ratio: 4/3;
+  background: var(--linen);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.05);
+}
+
+.gallery-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, rgba(27, 58, 92, 0.7) 0%, transparent 50%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  display: flex;
+  align-items: flex-end;
+  padding: 20px;
+}
+
+.gallery-item:hover .gallery-overlay {
+  opacity: 1;
+}
+
+.gallery-overlay span {
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* Wide items */
+.gallery-item.wide {
+  grid-column: span 2;
+}
+
+@media (max-width: 768px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+  .gallery-item.wide {
+    grid-column: span 1;
+  }
+}
+
+@media (max-width: 480px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ============================================
+   LIGHTBOX
+   ============================================ */
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background: rgba(0, 0, 0, 0.92);
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  cursor: zoom-out;
+}
+
+.lightbox.open {
+  display: flex;
+}
+
+.lightbox img {
+  max-width: 90vw;
+  max-height: 85vh;
+  object-fit: contain;
+  border-radius: 8px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 20px;
+  right: 24px;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.lightbox-close:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.lightbox-caption {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+/* ============================================
+   ABOUT
+   ============================================ */
+.about {
+  background: var(--linen);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.about-image {
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+}
+
+.about-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  min-height: 400px;
+}
+
+.about-image-badge {
+  position: absolute;
+  bottom: 24px;
+  left: 24px;
+  background: var(--navy);
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+}
+
+.about-image-badge span {
+  color: var(--sandstone);
+}
+
+.about-content h2 {
+  font-size: clamp(2rem, 3.5vw, 2.75rem);
+  color: var(--navy);
+  margin-bottom: 24px;
+}
+
+.about-content p {
+  color: var(--slate);
+  margin-bottom: 20px;
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+.about-content .highlight {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  color: var(--navy);
+  font-style: italic;
+  border-left: 3px solid var(--sandstone);
+  padding-left: 20px;
+  margin: 32px 0;
+}
+
+@media (max-width: 768px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+
+/* ============================================
+   WHY SECTION
+   ============================================ */
+.why {
+  background: var(--warm-white);
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.why-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 36px 28px;
+  border: 1px solid rgba(196, 169, 125, 0.12);
+  transition: all 0.3s ease;
+}
+
+.why-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(27, 58, 92, 0.06);
+}
+
+.why-number {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  color: var(--sandstone);
+  opacity: 0.35;
+  line-height: 1;
+  margin-bottom: 16px;
+}
+
+.why-card h3 {
+  font-size: 1.15rem;
+  color: var(--navy);
+  margin-bottom: 12px;
+}
+
+.why-card p {
+  font-size: 0.9rem;
+  color: var(--slate);
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .why-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 480px) {
+  .why-grid { grid-template-columns: 1fr; }
+}
+
+/* ============================================
+   TESTIMONIAL
+   ============================================ */
+.testimonial {
+  background: var(--navy);
+  padding: 80px 0;
+}
+
+.testimonial-inner {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.testimonial-stars {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+  margin-bottom: 28px;
+}
+
+.testimonial-stars svg {
+  width: 24px;
+  height: 24px;
+  fill: var(--sandstone);
+}
+
+.testimonial-quote {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  color: #fff;
+  font-style: italic;
+  line-height: 1.5;
+  margin-bottom: 28px;
+}
+
+.testimonial-attribution {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+}
+
+/* ============================================
+   CONTACT
+   ============================================ */
+.contact {
+  background: var(--linen);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: start;
+}
+
+.contact-info h2 {
+  font-size: clamp(2rem, 3.5vw, 2.75rem);
+  color: var(--navy);
+  margin-bottom: 20px;
+}
+
+.contact-info > p {
+  color: var(--slate);
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin-bottom: 40px;
+}
+
+.contact-detail {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.contact-detail-icon {
+  width: 48px;
+  height: 48px;
+  background: var(--navy);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.contact-detail-icon svg {
+  width: 22px;
+  height: 22px;
+  stroke: #fff;
+  fill: none;
+  stroke-width: 1.5;
+}
+
+.contact-detail-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.contact-detail-text .label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--slate);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.contact-detail-text .value {
+  font-size: 1.1rem;
+  color: var(--navy);
+  font-weight: 600;
+}
+
+.contact-detail-text .value a {
+  transition: color 0.2s;
+}
+
+.contact-detail-text .value a:hover {
+  color: var(--terracotta);
+}
+
+.contact-form-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 8px 32px rgba(27, 58, 92, 0.06);
+  border: 1px solid rgba(196, 169, 125, 0.1);
+}
+
+.contact-form-card h3 {
+  font-size: 1.5rem;
+  color: var(--navy);
+  margin-bottom: 8px;
+}
+
+.contact-form-card > p {
+  color: var(--slate);
+  font-size: 0.9rem;
+  margin-bottom: 28px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--charcoal);
+  margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid var(--linen);
+  border-radius: 8px;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--charcoal);
+  background: var(--warm-white);
+  transition: border-color 0.2s, box-shadow 0.2s;
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--sandstone);
+  box-shadow: 0 0 0 3px rgba(196, 169, 125, 0.15);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.form-submit {
+  width: 100%;
+  padding: 16px;
+  background: var(--terracotta);
+  color: #fff;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 8px;
+}
+
+.form-submit:hover {
+  background: #a85c3e;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(194, 112, 79, 0.3);
+}
+
+@media (max-width: 768px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+.footer {
+  background: var(--charcoal);
+  color: rgba(255, 255, 255, 0.7);
+  padding: 64px 0 32px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 48px;
+  margin-bottom: 48px;
+}
+
+.footer-brand {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: #fff;
+  margin-bottom: 16px;
+}
+
+.footer-brand span {
+  color: var(--sandstone);
+}
+
+.footer-desc {
+  font-size: 0.9rem;
+  line-height: 1.7;
+  margin-bottom: 24px;
+}
+
+.footer-social {
+  display: flex;
+  gap: 12px;
+}
+
+.footer-social a {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.footer-social a:hover {
+  background: var(--sandstone);
+  color: var(--charcoal);
+}
+
+.footer-social a svg {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.footer-social a:hover svg {
+  color: var(--charcoal);
+}
+
+.footer-col h4 {
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.4);
+  margin-bottom: 20px;
+}
+
+.footer-col a {
+  display: block;
+  font-size: 0.9rem;
+  padding: 6px 0;
+  transition: color 0.2s;
+}
+
+.footer-col a:hover {
+  color: var(--sandstone);
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 0.8rem;
+}
+
+.footer-bottom a:hover {
+  color: var(--sandstone);
+}
+
+@media (max-width: 768px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+  }
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- ========== NAVIGATION ========== -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">Newport <span>Awning</span></a>
+
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#portfolio">Our Work</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li>
+        <a href="tel:+17145561204" class="nav-phone">
+          <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          (714) 556-1204
+        </a>
+      </li>
+    </ul>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#services" onclick="closeMobile()">Services</a>
+  <a href="#portfolio" onclick="closeMobile()">Our Work</a>
+  <a href="#about" onclick="closeMobile()">About</a>
+  <a href="#contact" onclick="closeMobile()">Contact</a>
+  <a href="tel:+17145561204" class="mobile-phone">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+    (714) 556-1204
+  </a>
+</div>
+
+<!-- ========== HERO ========== -->
+<header class="hero" id="hero">
+  <div class="hero-bg" role="img" aria-label="Elegant fixed awning on a Mediterranean-style home in Orange County"></div>
+  <div class="hero-content">
+    <div class="hero-badge">Est. 1977 · Orange County, CA</div>
+    <h1>Crafted in the Shade<br>Since <em>'77</em></h1>
+    <p>Family-owned. Hand-built. Trusted by Southern California for over 47&nbsp;years.</p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn-primary">
+        Get a Free Estimate
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <a href="tel:+17145561204" class="btn-secondary">
+        <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+        Call (714) 556-1204
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- ========== TRUST BAR ========== -->
+<section class="trust-bar">
+  <div class="container">
+    <div class="trust-bar-inner">
+      <span>Est. 1977</span>
+      <span class="trust-dot" aria-hidden="true"></span>
+      <span>Family Owned</span>
+      <span class="trust-dot" aria-hidden="true"></span>
+      <span>5-Year Warranty</span>
+      <span class="trust-dot" aria-hidden="true"></span>
+      <span>Licensed &amp; Insured</span>
+      <span class="trust-dot" aria-hidden="true"></span>
+      <span>100% Custom Built</span>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SERVICES ========== -->
+<section class="section services" id="services">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-label">What We Do</div>
+      <h2 class="section-title">Shade Solutions for Every Space</h2>
+      <p class="section-subtitle">From backyard patios to commercial storefronts — every project is custom-designed, hand-built, and installed by our expert team.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <div class="service-card fade-in">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M3 17h18M5 17V7a2 2 0 012-2h10a2 2 0 012 2v10"/><path d="M9 5v12M15 5v12"/><path d="M3 9h18"/></svg>
+        </div>
+        <h3>Retractable Awnings</h3>
+        <p>Extend your living space with motorized or manual retractable awnings. Shade when you want it, sun when you don't.</p>
+        <a href="#contact" class="service-link">Get a Quote <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+
+      <div class="service-card fade-in">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M3 11l9-9 9 9"/><path d="M5 11v8a2 2 0 002 2h10a2 2 0 002-2v-8"/></svg>
+        </div>
+        <h3>Fixed Awnings</h3>
+        <p>Classic, permanent shade solutions for windows, doors, and entryways. Custom-fitted with premium Sunbrella fabrics.</p>
+        <a href="#contact" class="service-link">Get a Quote <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+
+      <div class="service-card fade-in">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M4 6h16"/><path d="M4 6c0 4 3.5 6 8 6s8-2 8-6"/><path d="M7 12v7M17 12v7"/><path d="M4 19h16"/></svg>
+        </div>
+        <h3>Slide-on-Wire Canopies</h3>
+        <p>Elegant, retractable canopy panels that glide along stainless steel cables. Perfect for pergolas and patio covers.</p>
+        <a href="#contact" class="service-link">Get a Quote <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+
+      <div class="service-card fade-in">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/></svg>
+        </div>
+        <h3>Commercial Awnings</h3>
+        <p>Make your business stand out. Custom storefront awnings, restaurant canopies, and branded shade structures.</p>
+        <a href="#contact" class="service-link">Get a Quote <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+
+      <div class="service-card fade-in">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M4 4l8 4 8-4"/><path d="M4 4v4l8 4"/><path d="M20 4v4l-8 4"/><path d="M4 8v8l8 4 8-4V8"/></svg>
+        </div>
+        <h3>Shade Sails</h3>
+        <p>Modern, architectural shade sails that transform outdoor spaces. Custom shapes, sizes, and colors for any layout.</p>
+        <a href="#contact" class="service-link">Get a Quote <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+
+      <div class="service-card fade-in">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M3 15h18"/></svg>
+        </div>
+        <h3>Droprolls &amp; Sunscreens</h3>
+        <p>Block harsh sun and glare without blocking the view. Exterior roller shades and solar screens for windows and patios.</p>
+        <a href="#contact" class="service-link">Get a Quote <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========== PORTFOLIO ========== -->
+<section class="section portfolio" id="portfolio">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-label">Portfolio</div>
+      <h2 class="section-title">Our Work Speaks for Itself</h2>
+      <p class="section-subtitle">Nearly five decades of craftsmanship across Southern California. Here's a look at some of our favorite projects.</p>
+    </div>
+
+    <div class="filter-chips fade-in">
+      <button class="filter-chip active" data-filter="all">All</button>
+      <button class="filter-chip" data-filter="residential">Residential</button>
+      <button class="filter-chip" data-filter="commercial">Commercial</button>
+      <button class="filter-chip" data-filter="shade-sails">Shade Sails</button>
+    </div>
+
+    <div class="gallery-grid">
+
+      <div class="gallery-item wide fade-in" data-category="residential">
+        <img src="images/8802284_orig.jpg" alt="Elegant fixed spear-style awning with decorative iron brackets on a Mediterranean home" loading="lazy" width="800" height="600">
+        <div class="gallery-overlay"><span>Fixed Awning — Residential</span></div>
+      </div>
+
+      <div class="gallery-item fade-in" data-category="residential">
+        <img src="images/7347120_orig.jpg" alt="Multi-level retractable awnings on an upscale stone-veneer home" loading="lazy" width="800" height="600">
+        <div class="gallery-overlay"><span>Retractable Awnings — Residential</span></div>
+      </div>
+
+      <div class="gallery-item fade-in" data-category="commercial">
+        <img src="images/6907232_orig.jpg" alt="Green and white striped storefront awnings on The Crab Cooker restaurant" loading="lazy" width="800" height="600">
+        <div class="gallery-overlay"><span>Storefront Awnings — The Crab Cooker</span></div>
+      </div>
+
+      <div class="gallery-item fade-in" data-category="shade-sails">
+        <img src="images/2778752_orig.jpg" alt="Red and green shade sails over a commercial outdoor patio dining area" loading="lazy" width="800" height="600">
+        <div class="gallery-overlay"><span>Shade Sails — Commercial Patio</span></div>
+      </div>
+
+      <div class="gallery-item fade-in" data-category="residential">
+        <img src="images/9332738_orig.jpg" alt="Slide-on-wire retractable canopy panels on a residential pergola" loading="lazy" width="800" height="600">
+        <div class="gallery-overlay"><span>Slide-on-Wire Canopy — Residential</span></div>
+      </div>
+
+      <div class="gallery-item wide fade-in" data-category="commercial">
+        <img src="images/img-12281.jpg" alt="Colorful rainbow-striped awning on a vibrant candy shop storefront" loading="lazy" width="800" height="600">
+        <div class="gallery-overlay"><span>Custom Storefront Awning — Commercial</span></div>
+      </div>
+
+      <div class="gallery-item fade-in" data-category="residential">
+        <img src="images/2637877_orig.jpg" alt="Exterior roller shades on a modern contemporary home" loading="lazy" width="800" height="600">
+        <div class="gallery-overlay"><span>Exterior Roller Shades — Residential</span></div>
+      </div>
+
+      <div class="gallery-item fade-in" data-category="residential">
+        <img src="images/o-2.jpg" alt="Retractable canopy on a pergola over an upscale residential patio with fireplace" loading="lazy" width="800" height="600">
+        <div class="gallery-overlay"><span>Pergola Canopy — Residential</span></div>
+      </div>
+
+      <div class="gallery-item fade-in" data-category="residential">
+        <img src="images/12743633-975120042535040-8423105870686652761-n.jpg" alt="Blue fixed spear-style awning on a Spanish Mediterranean home" loading="lazy" width="800" height="600">
+        <div class="gallery-overlay"><span>Fixed Awning — Mediterranean Home</span></div>
+      </div>
+
+      <div class="gallery-item fade-in" data-category="shade-sails">
+        <img src="images/3122502_orig.jpg" alt="Dark gray triangular shade sails over a modern residential deck" loading="lazy" width="800" height="600">
+        <div class="gallery-overlay"><span>Shade Sails — Residential Deck</span></div>
+      </div>
+
+      <div class="gallery-item fade-in" data-category="residential">
+        <img src="images/8978038_orig.jpg" alt="Dome barrel-style awning over a cottage-style home entrance" loading="lazy" width="800" height="600">
+        <div class="gallery-overlay"><span>Dome Awning — Residential Entry</span></div>
+      </div>
+
+      <div class="gallery-item fade-in" data-category="commercial">
+        <img src="images/276389.jpg" alt="Multi-color shade sails in burgundy, green and tan over a commercial restaurant patio" loading="lazy" width="800" height="600">
+        <div class="gallery-overlay"><span>Shade Sails — Restaurant Patio</span></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========== ABOUT ========== -->
+<section class="section about" id="about">
+  <div class="container">
+    <div class="about-grid">
+
+      <div class="about-image fade-in-left">
+        <img src="images/7347120_orig.jpg" alt="Newport Awning Company retractable awning installation on a luxury home" loading="lazy" width="800" height="600">
+        <div class="about-image-badge">Since <span>'77</span></div>
+      </div>
+
+      <div class="about-content fade-in-right">
+        <div class="section-label">Our Story</div>
+        <h2>Built by Hand.<br>Backed by Family.</h2>
+        <p>In 1977, Newport Awning Company became the first licensed awning contractor in Orange County. What started as a small family operation has grown into Southern California's most trusted name in custom shade solutions — and we're still family-owned, still building by hand.</p>
+        <p>Every awning we make is fabricated right here in Orange County. We don't outsource. We don't cut corners. We use premium Sunbrella fabrics and Tenara thread because our customers deserve materials that last as long as our reputation.</p>
+        <div class="highlight">"We don't just install awnings. We build shade that lasts."</div>
+        <p>From residential patios to commercial storefronts, from shade sails to retractable canopies — we've done it all, and we do it right. That's why our customers keep coming back, and keep sending their friends.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========== WHY SECTION ========== -->
+<section class="section why" id="why">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-label">Why Choose Us</div>
+      <h2 class="section-title">Why Newport Awning</h2>
+      <p class="section-subtitle">When you've been doing this for 47 years, you learn a few things about what matters.</p>
+    </div>
+
+    <div class="why-grid">
+
+      <div class="why-card fade-in">
+        <div class="why-number">01</div>
+        <h3>47 Years of Expertise</h3>
+        <p>Orange County's first licensed awning contractor. We've seen every roof angle, every architectural style, every challenge — and we've solved them all.</p>
+      </div>
+
+      <div class="why-card fade-in">
+        <div class="why-number">02</div>
+        <h3>Custom Built by Hand</h3>
+        <p>Every awning is fabricated in our Orange County shop. Not mass-produced, not drop-shipped. Measured, cut, and sewn by people who care about their craft.</p>
+      </div>
+
+      <div class="why-card fade-in">
+        <div class="why-number">03</div>
+        <h3>Premium Materials Only</h3>
+        <p>We use Sunbrella fabrics and Tenara thread — the industry's gold standard. Because shade that fades in two years isn't really shade at all.</p>
+      </div>
+
+      <div class="why-card fade-in">
+        <div class="why-number">04</div>
+        <h3>5-Year Warranty</h3>
+        <p>Materials and workmanship, no questions asked. We stand behind everything we build because we know how long it's going to last.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========== TESTIMONIAL ========== -->
+<section class="testimonial">
+  <div class="container">
+    <div class="testimonial-inner fade-in">
+
+      <div class="testimonial-stars">
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      </div>
+
+      <blockquote class="testimonial-quote">
+        "Our customers are our best salespeople. We'll let our work speak for itself."
+      </blockquote>
+
+      <div class="testimonial-attribution">— Newport Awning Company</div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section class="section contact" id="contact">
+  <div class="container">
+    <div class="contact-grid">
+
+      <div class="contact-info fade-in-left">
+        <div class="section-label">Get Started</div>
+        <h2>Get Your Free&nbsp;Estimate</h2>
+        <p>Ready to transform your outdoor space? Tell us about your project and we'll get back to you within one business day with a custom quote.</p>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon">
+            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          </div>
+          <div class="contact-detail-text">
+            <span class="label">Call Us</span>
+            <span class="value"><a href="tel:+17145561204">(714) 556-1204</a></span>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon">
+            <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+          </div>
+          <div class="contact-detail-text">
+            <span class="label">Email</span>
+            <span class="value"><a href="mailto:info@newportawning.com">info@newportawning.com</a></span>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon">
+            <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div class="contact-detail-text">
+            <span class="label">Service Area</span>
+            <span class="value">Serving All of Southern California</span>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          </div>
+          <div class="contact-detail-text">
+            <span class="label">Hours</span>
+            <span class="value">Mon – Fri, 8:00 AM – 5:00 PM</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-card fade-in-right">
+        <h3>Request a Quote</h3>
+        <p>Fill out the form below and we'll be in touch.</p>
+        <form action="https://formspree.io/f/xpznqwla" method="POST" id="quoteForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" required placeholder="John Smith">
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="(555) 555-5555">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" required placeholder="john@example.com">
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="service">Service Type</label>
+              <select id="service" name="service">
+                <option value="">Select a service...</option>
+                <option value="retractable-awnings">Retractable Awnings</option>
+                <option value="fixed-awnings">Fixed Awnings</option>
+                <option value="slide-on-wire">Slide-on-Wire Canopies</option>
+                <option value="commercial">Commercial Awnings</option>
+                <option value="shade-sails">Shade Sails</option>
+                <option value="droprolls">Droprolls & Sunscreens</option>
+                <option value="other">Other / Not Sure</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="city">City / Area</label>
+              <input type="text" id="city" name="city" placeholder="Newport Beach, CA">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="message">Project Description</label>
+            <textarea id="message" name="message" placeholder="Tell us about your project — dimensions, location, what you're looking for..."></textarea>
+          </div>
+          <button type="submit" class="form-submit">Send My Quote Request</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+
+      <div>
+        <div class="footer-brand">Newport <span>Awning</span></div>
+        <p class="footer-desc">Orange County's first licensed awning contractor. Family-owned since 1977. Custom shade solutions built to last.</p>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/NewportAwning" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/newportawning" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="#services">Retractable Awnings</a>
+        <a href="#services">Fixed Awnings</a>
+        <a href="#services">Slide-on-Wire Canopies</a>
+        <a href="#services">Commercial Awnings</a>
+        <a href="#services">Shade Sails</a>
+        <a href="#services">Droprolls & Sunscreens</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#about">About Us</a>
+        <a href="#portfolio">Our Work</a>
+        <a href="#why">Why Newport</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="tel:+17145561204">(714) 556-1204</a>
+        <a href="mailto:info@newportawning.com">info@newportawning.com</a>
+        <a>Orange County, CA</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Newport Awning Company. Family owned since 1977.</span>
+      <span>Licensed Awning Contractor &middot; CA Lic #XXXXXX</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ========== LIGHTBOX ========== -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" aria-label="Close lightbox">&times;</button>
+  <img src="" alt="" id="lightboxImg">
+  <div class="lightbox-caption" id="lightboxCaption"></div>
+</div>
+
+<script>
+// ============================================
+// NAVIGATION
+// ============================================
+const nav = document.getElementById('nav');
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobileMenu');
+
+// Scroll effect
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', window.scrollY > 50);
+});
+
+// Hamburger toggle
+hamburger.addEventListener('click', () => {
+  hamburger.classList.toggle('active');
+  mobileMenu.classList.toggle('open');
+  document.body.style.overflow = mobileMenu.classList.contains('open') ? 'hidden' : '';
+});
+
+function closeMobile() {
+  hamburger.classList.remove('active');
+  mobileMenu.classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+// ============================================
+// SCROLL ANIMATIONS
+// ============================================
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry, index) => {
+    if (entry.isIntersecting) {
+      // Stagger animations for siblings
+      const parent = entry.target.parentElement;
+      const siblings = Array.from(parent.children).filter(el =>
+        el.classList.contains('fade-in') ||
+        el.classList.contains('fade-in-left') ||
+        el.classList.contains('fade-in-right')
+      );
+      const siblingIndex = siblings.indexOf(entry.target);
+      const delay = siblingIndex * 100;
+
+      setTimeout(() => {
+        entry.target.classList.add('visible');
+      }, delay);
+
+      observer.unobserve(entry.target);
+    }
+  });
+}, {
+  threshold: 0.15,
+  rootMargin: '0px 0px -40px 0px'
+});
+
+document.querySelectorAll('.fade-in, .fade-in-left, .fade-in-right').forEach(el => {
+  observer.observe(el);
+});
+
+// ============================================
+// PORTFOLIO FILTERS
+// ============================================
+const filterChips = document.querySelectorAll('.filter-chip');
+const galleryItems = document.querySelectorAll('.gallery-item');
+
+filterChips.forEach(chip => {
+  chip.addEventListener('click', () => {
+    const filter = chip.dataset.filter;
+
+    filterChips.forEach(c => c.classList.remove('active'));
+    chip.classList.add('active');
+
+    galleryItems.forEach(item => {
+      if (filter === 'all' || item.dataset.category === filter) {
+        item.style.display = '';
+        setTimeout(() => { item.style.opacity = '1'; item.style.transform = 'scale(1)'; }, 50);
+      } else {
+        item.style.opacity = '0';
+        item.style.transform = 'scale(0.95)';
+        setTimeout(() => { item.style.display = 'none'; }, 300);
+      }
+    });
+  });
+});
+
+// ============================================
+// LIGHTBOX
+// ============================================
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightboxImg');
+const lightboxCaption = document.getElementById('lightboxCaption');
+const lightboxClose = document.querySelector('.lightbox-close');
+
+galleryItems.forEach(item => {
+  item.addEventListener('click', () => {
+    const img = item.querySelector('img');
+    const caption = item.querySelector('.gallery-overlay span');
+    lightboxImg.src = img.src;
+    lightboxImg.alt = img.alt;
+    lightboxCaption.textContent = caption ? caption.textContent : '';
+    lightbox.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  });
+});
+
+function closeLightbox() {
+  lightbox.classList.remove('open');
+  document.body.style.overflow = '';
+  lightboxImg.src = '';
+}
+
+lightbox.addEventListener('click', (e) => {
+  if (e.target === lightbox || e.target === lightboxClose) {
+    closeLightbox();
+  }
+});
+
+lightboxClose.addEventListener('click', closeLightbox);
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && lightbox.classList.contains('open')) {
+    closeLightbox();
+  }
+});
+
+// ============================================
+// SMOOTH SCROLL (polyfill for anchor links)
+// ============================================
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function(e) {
+    const target = document.querySelector(this.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      const offset = 72; // nav height
+      const top = target.getBoundingClientRect().top + window.pageYOffset - offset;
+      window.scrollTo({ top, behavior: 'smooth' });
+    }
+  });
+});
+</script>
+
+</body>
+</html>
